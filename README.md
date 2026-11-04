@@ -6,7 +6,7 @@ OrangeFox R12 (fox_14.1) recovery for the Redmi Note 17 `zephyr`. The phone has 
 
 | Path | Contents | In git |
 |---|---|---|
-| `device_xiaomi_zephyr/` | Device tree. Separate repo: branch `zephyr` on top of upstream `fox-14.1` (remote `upstream`) | own repo |
+| `device_xiaomi_zephyr/` | Device tree: [ngarana/device_xiaomi_zephyr](https://github.com/ngarana/device_xiaomi_zephyr), branch `zephyr`, on top of upstream `fox-14.1` (remote `upstream`) | own repo |
 | `scripts/` | Build and sync scripts | yes |
 | `docker/Dockerfile` | `fox-builder:22.04` build image | yes |
 | `manifests/fox_14.1-pinned.xml` | `repo manifest -r` from 2026-11-04: the exact revision of every source project | yes |
