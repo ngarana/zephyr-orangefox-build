@@ -1,0 +1,9 @@
+# Source checkout (150 GB, on the WD SSD) and build output
+/work
+# Separate git repos
+/device_xiaomi_zephyr/
+/tree/
+# Logs
+*.log
+# Device-specific data (serial number etc.); never commit
+/backup-311/

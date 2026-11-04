@@ -1,0 +1,11 @@
+--- orangefox_sync.sh	2026-10-31 09:41:54.399015024 +0300
++++ post_sync.sh	2026-11-04 04:52:27.450364045 +0300
+@@ -499,7 +499,7 @@
+ 
+     init_script;
+ 
+-    get_twrp_minimal_manifest;
++    : # skipped: tree already synced
+ 
+     patch_minimal_manifest;
+ 
