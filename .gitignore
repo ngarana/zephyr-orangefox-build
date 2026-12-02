@@ -7,3 +7,8 @@
 *.log
 # Device-specific data (serial number etc.); never commit
 /backup-311/
+# Build artifacts and extracted images
+/-.*
+*.img
+/kernel-susfs
+kernel-susfs
