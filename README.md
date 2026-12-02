@@ -296,6 +296,15 @@ f21e429426aab3fc689fa4d0be1729dd04cb48a78b3140d69f2f41b6ab6494fe  stock-311/init
 9904c83b998ad764be7798c6d4959ebae36851ca875c0f1ede543b5db4110478  stock-311/vbmeta.img
 ```
 
+## AI Assistance Disclosure
+
+This project was developed with **heavy assistance from Large Language Models**:
+
+- **Claude Code** (Anthropic) — architecture, build scripts, kernel patching logic, documentation
+- **Agy** — research, debugging, kernel configuration, AOSP version mapping
+
+All code has been reviewed, tested on hardware, and validated by the human maintainer. The LLM assistance accelerated development but final responsibility for correctness and safety rests with the maintainer.
+
 ## License
 
 This project is licensed under the **GNU General Public License v3.0** — see [LICENSE](LICENSE) for details.
