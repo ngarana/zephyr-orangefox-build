@@ -301,7 +301,7 @@ f21e429426aab3fc689fa4d0be1729dd04cb48a78b3140d69f2f41b6ab6494fe  stock-311/init
 This project was developed with **heavy assistance from Large Language Models**:
 
 - **Claude Code** (Anthropic) — architecture, build scripts, kernel patching logic, documentation
-- **Agy** — research, debugging, kernel configuration, AOSP version mapping
+- **Agy** (Google Antigravity) — research, debugging, kernel configuration, AOSP version mapping
 
 All code has been reviewed, tested on hardware, and validated by the human maintainer. The LLM assistance accelerated development but final responsibility for correctness and safety rests with the maintainer.
 
