@@ -13,7 +13,7 @@ This repository provides **both** a custom recovery and a patched kernel for the
 
 The device runs HyperOS OS3.0.311.0 (Android 16) / OS4.0.4.0 (Android 17) with GKI 5.15.
 
-> **⚠️ Disclaimer**: This is an unofficial build. Flash at your own risk. Unlocking the bootloader and flashing custom recoveries/kernels may void your warranty. The maintainers are not responsible for bricked devices, dead SD cards, or any other damage.
+> **⚠️ Disclaimer**: This is an unofficial build. Flash at your own risk. Unlocking the bootloader and flashing custom recoveries/kernels may void your warranty. The maintainers are not responsible for bricked devices or any other damage.
 
 ## Prerequisites
 
@@ -301,7 +301,7 @@ f21e429426aab3fc689fa4d0be1729dd04cb48a78b3140d69f2f41b6ab6494fe  stock-311/init
 This project was developed with **heavy assistance from Large Language Models**:
 
 - **Claude Code** (Anthropic) — architecture, build scripts, kernel patching logic, documentation
-- **Agy** (Google Antigravity) — research, debugging, kernel configuration, AOSP version mapping
+- **Google Antigravity** (Google) — research, debugging, kernel configuration, AOSP version mapping
 
 All code has been reviewed, tested on hardware, and validated by the human maintainer. The LLM assistance accelerated development but final responsibility for correctness and safety rests with the maintainer.
 
