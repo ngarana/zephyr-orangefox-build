@@ -1,12 +1,19 @@
-# OrangeFox for Redmi Note 17 (zephyr)
+# Redmi Note 17 (zephyr) — OrangeFox Recovery + Custom Kernel
 
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL%203.0-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
-[![Build: OrangeFox R12](https://img.shields.io/badge/OrangeFox-R12%20(fox_14.1)-orange.svg)](https://gitlab.com/OrangeFox)
-[![Kernel: 5.15](https://img.shields.io/badge/Kernel-5.15-green.svg)](https://www.kernel.org/)
+[![Recovery: OrangeFox R12](https://img.shields.io/badge/OrangeFox-R12%20(fox_14.1)-orange.svg)](https://gitlab.com/OrangeFox)
+[![Kernel: 5.15 GKI](https://img.shields.io/badge/Kernel-5.15%20GKI-green.svg)](https://www.kernel.org/)
+[![SukiSU: Ultra](https://img.shields.io/badge/SukiSU-Ultra-purple.svg)](https://github.com/SukiSU-Ultra/SukiSU-Ultra)
+[![SUSFS: susfs4ksu](https://img.shields.io/badge/SUSFS-susfs4ksu-purple.svg)](https://github.com/zhh20188/susfs4ksu)
 
-OrangeFox R12 (fox_14.1) recovery for the Redmi Note 17 `zephyr`. The phone has a Qualcomm SM6225 (bengal), runs HyperOS OS3.0.311.0.WBUMIXM on Android 16, and uses a GKI 5.15 kernel. The port is based on chickendrop89's `device_xiaomi_unified-recovery` (sm6225ad/tapas).
+This repository provides **both** a custom recovery and a patched kernel for the Redmi Note 17 `zephyr` (Qualcomm SM6225 / bengal):
 
-> **⚠️ Disclaimer**: This is an unofficial build. Flash at your own risk. Unlocking the bootloader and flashing custom recoveries may void your warranty. The maintainers are not responsible for bricked devices, dead SD cards, or any other damage.
+- **OrangeFox Recovery R12** (fox_14.1) — based on chickendrop89's `device_xiaomi_unified-recovery` (sm6225ad/tapas)
+- **GKI 5.15 Kernel** with **SukiSU Ultra** (built-in) + **SUSFS** (susfs4ksu v2.3.0-r8) — rebuilt from exact stock sources for each HyperOS OTA
+
+The device runs HyperOS OS3.0.311.0 (Android 16) / OS4.0.4.0 (Android 17) with GKI 5.15.
+
+> **⚠️ Disclaimer**: This is an unofficial build. Flash at your own risk. Unlocking the bootloader and flashing custom recoveries/kernels may void your warranty. The maintainers are not responsible for bricked devices, dead SD cards, or any other damage.
 
 ## Prerequisites
 
@@ -73,6 +80,7 @@ To pin exact revisions, copy `manifests/fox_14.1-pinned.xml` into `.repo/manifes
 
 ## Building
 
+### OrangeFox Recovery
 ```bash
 # Normal build with decryption (~20-30 min; ~10 min with warm ccache)
 scripts/run-build.sh
@@ -85,6 +93,17 @@ tail -f "$WORK_DIR/build.log"
 ```
 
 Output: `$WORK_DIR/fox_14.1/out/target/product/zephyr/OrangeFox-*.img`
+
+### Custom Kernel (SukiSU + SUSFS)
+```bash
+# Requires stock boot.img and modules in $STOCK_DIR (see "Stock Kernel with SUSFS")
+scripts/run-kernel-susfs.sh
+
+# Follow build log
+tail -f "$KERNEL_SUSFS_DIR/build.log"
+```
+
+Output: `$KERNEL_SUSFS_DIR/out/boot_<slot>_stock-*.img`
 
 ## Flashing and Restoring
 
